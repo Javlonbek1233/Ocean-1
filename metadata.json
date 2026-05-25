@@ -1,0 +1,6 @@
+{
+  "name": "Cafe Ocean",
+  "description": "A dark ocean luxury themed premium cafe website featuring a state-of-the-art visual experience, custom parallax scroll animations, interactive menus, gallery lightbox, and reservation system.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
